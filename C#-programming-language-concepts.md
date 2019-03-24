@@ -74,6 +74,65 @@ In pass by reference, a reference of memory location of argument will be copied 
 ## 14. Ref modifier vs out modifier?
 Ref tells the compiler that object is initialized before entering the function.
 Out tells the compiler that object will be initialized inside the function.
+## 15. Constant vs read-only?
+Constant variable should be initialized when they are declared (in compile time), and the value can’t be change afterwards.
+in addition, constants are implicitly static which means they can be accessed before any instance of class be created.
+Read-only variable can be initialized at runtime within the constructor
+
+In summary:
+- constants must have value at compilation time.
+- constants are static by default.
+- read-only must have set value, by the time constructor exist.
+- read-only are evaluated when instance is created.
+## 16. Access modifiers?
+- **Public**:  types and members can be accessed by any code in the same assembly or other assemblies that references it.
+- **Private**: type and members can be used only by the code in same class or struct.
+- **Protected**: type and member can be used only by the code in the same class or in the classes which inherit from that.
+- **Internal**: type and member can be accessed by any code in same assembly but not from another assembly.
+- **Protected internal**: types and members can be accessed by any code in the same assembly or from types that are derived from the containing class
+- **Private protected**: access is limited to the containing class or types derived from the containing class within the current assembly. 
+## 17. Static modifier?
+We use static modifier to declare a static member, which belongs to the type itself rather than to a specific object.
+The static modifier can be used with classes, fields, methods, properties, operators, events, and constructors, but it cannot be used for indexers, finalizers, and types other than classes.  
+- **Static class**
+1.  Contain only static members.
+2. Cannot be instantiated using new keyword.
+3.  Is sealed
+
+- ### **Static member**
+A non-static class can contain static methods, fields, properties, events.
+Static methods and properties can only access other static items.
+To demonstrate static members, consider a class that represent a company employee. Assume that the class contain a method to count employees and a field to store the number of employees. Both the method and the filed do not belong to any instance employee instead they belong to the company class. Therefore, they should be declared as static members of class.
+- ### **Static constructor**
+a static or non-static class can have a static constructor without any access modifier like public, private, protected, etc.
+a static constructor in non-static class runs only once when the class is instantiated for the first time.
+A static constructor in static class runs only once when any of static members accessed for the first time. 
+
+## 18. Sealed modifier?
+- ### **Sealed Class**
+When applied to a class, the sealed modifier prevents other classes from inheriting from it.
+- ### **Sealed Method/Property**
+ You can also use sealed modifier on a method or property that overrides a virtual method or property in a base class. This enables you to allow classes to derive from your class and prevent them from overriding specific virtual methods or properties.
+We use sealed modifier:
+- The potential benefit that deriving classes might gain thorough the ability to customise your class.
+- The potential that deriving classes could modify your classes in such a way that they would no longer work correctly or as expected.
+	
+	
+## 19. Abstract modifier?
+Abstract modifier indicates that a class or a member is missing implementation.
+We use abstract when you want to provide some common behaviour, while forcing other
+developers to follow your design.
+ ### **Abstract class**
+Abstract classes have the following features
+- An abstract class cannot be instantiated.
+- An abstract class may contain abstract methods and accessors.
+- A non-abstract class derived from abstract class must include actual implementation of all inherited abstract methods and accessors.
+
+### **Abstract method**
+- Should be defined in abstract class
+- Do not have implementations.
+- Must be overridden in non-abstract derived class
+
 
 
 
