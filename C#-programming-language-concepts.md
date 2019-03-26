@@ -119,7 +119,7 @@ We use sealed modifier:
 	
 	
 ## 19. Abstract modifier?
-Abstract modifier indicates that a class or a member is missing implementation.
+Abstract modifier indicates that a class or a member is missing implementation, and must be implemented in derived class 
 We use abstract when you want to provide some common behaviour, while forcing other
 developers to follow your design.
  ### **Abstract class**
@@ -132,6 +132,9 @@ Abstract classes have the following features
 - Should be defined in abstract class
 - Do not have implementations.
 - Must be overridden in non-abstract derived class
+
+## 20. Method overloading?
+method overloading means having methods with same name but different signature. it performed by changing the number of arguments and the data types of arguments.
 
 
 
