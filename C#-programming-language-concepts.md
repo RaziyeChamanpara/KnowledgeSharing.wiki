@@ -85,11 +85,11 @@ In summary:
 - read-only must have set value, by the time constructor exist.
 - read-only are evaluated when instance is created.
 ## 16. Access modifiers?
-- **Public**:  types and members can be accessed by any code in the same assembly or other assemblies that references it.
-- **Private**: type and members can be used only by the code in same class or struct.
-- **Protected**: type and member can be used only by the code in the same class or in the classes which inherit from that.
-- **Internal**: type and member can be accessed by any code in same assembly but not from another assembly.
-- **Protected internal**: types and members can be accessed by any code in the same assembly or from types that are derived from the containing class
+- **public**:  types and members can be accessed by any code in the same assembly or other assemblies that references it.
+- **private**: type and members can be used only by the code in same class or struct.
+- **protected**: type and member can be used only by the code in the same class or in the classes which inherit from that.
+- **internal**: type and member can be accessed by any code in same assembly but not from another assembly.
+- **protected internal**: types and members can be accessed by any code in the same assembly or from types that are derived from the containing class
 - **Private protected**: access is limited to the containing class or types derived from the containing class within the current assembly. 
 ## 17. Static modifier?
 We use static modifier to declare a static member, which belongs to the type itself rather than to a specific object.
@@ -112,10 +112,10 @@ A static constructor in static class runs only once when any of static members a
 - ### **Sealed Class**
 When applied to a class, the sealed modifier prevents other classes from inheriting from it.
 - ### **Sealed Method/Property**
- You can also use sealed modifier on a method or property that overrides a virtual method or property in a base class. This enables you to allow classes to derive from your class and prevent them from overriding specific virtual methods or properties.
+ You can also use sealed modifier on a method or property that overrides a virtual method or property in a base class. This enables you to allow classes to derive from your class and prevent them from overriding specific virtual methods or properties   .
 We use sealed modifier:
-- The potential benefit that deriving classes might gain thorough the ability to customise your class.
-- The potential that deriving classes could modify your classes in such a way that they would no longer work correctly or as expected.
+- To prevent the potential benefit that deriving classes might gain thorough the ability to customise your class.
+- To prevent the potential that deriving classes could modify your classes in such a way that they would no longer work correctly or as expected.
 	
 	
 ## 19. Abstract modifier?
@@ -134,7 +134,7 @@ Abstract classes have the following features
 - Must be overridden in non-abstract derived class
 
 ## 20. Method overloading?
-method overloading means having methods with same name but different signature. it performed by changing the number of arguments and the data types of arguments.
+Method overloading means having methods with same name but different signatures. it performs by changing the number of arguments and the data types of arguments.
 
 
 
