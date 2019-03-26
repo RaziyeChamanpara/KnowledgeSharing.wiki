@@ -112,7 +112,8 @@ A static constructor in static class runs only once when any of static members a
 - ### **Sealed Class**
 When applied to a class, the sealed modifier prevents other classes from inheriting from it.
 - ### **Sealed Method/Property**
- You can also use sealed modifier on a method or property that overrides a virtual method or property in a base class. This enables you to allow classes to derive from your class and prevent them from overriding specific virtual methods or properties   .
+ You can also use sealed modifier on a method or property that overrides a virtual method or property in a base class. This enables you to allow classes to derive from your class and prevent them from overriding specific virtual methods or properties.
+
 We use sealed modifier:
 - To prevent the potential benefit that deriving classes might gain thorough the ability to customise your class.
 - To prevent the potential that deriving classes could modify your classes in such a way that they would no longer work correctly or as expected.
