@@ -63,10 +63,9 @@ As the number of classes and namespaces grow further you may want to physically 
 ## 10. What is value type?
 A value type holds the data within its own memory allocation.
 
-Value type variables are stored in the stack.
+If you assign a value type to another variable, the value is copied directly, and both variables work independently. 
 
-When you create value type, a single space in memory is allocated to store the value and the variable directly holds the value. If you assign it to another variable, the value is copied directly
-And both variables work independently. 
+Value type variables are stored in the stack.
 
 Memory allocation for value type variable is done automatically so you don’t have to worry about it. When this variable goes out of scope it will immediately get removed form stack by run-time or CLR.  
 	
