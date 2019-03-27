@@ -121,7 +121,7 @@ We use static modifier to declare a static member, which belongs to the type its
 The static modifier can be used with classes, fields, methods, properties, operators, events, and constructors, but it cannot be used for indexers, finalizers, and types other than classes.  
 - **Static class**
 1. Contain only static members.
-2. Cannot be instantiated using new keyword.
+2. Cannot be instantiated using **new **keyword.
 3. Is sealed
 
 - ### **Static member**
