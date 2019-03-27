@@ -166,7 +166,10 @@ Abstract classes have the following features
 
 ## 20. Method overloading?
 Method overloading means having methods with same name but different signatures. it performs by changing the number of arguments and the data types of arguments.
+## 21. Method overriding?
+method overriding is modifying the implementation of an inherited method.
 
+when we use inheritance there are times that we may want change the implementation of method that we inherit from base class. That's where we can use method overriding, so we override the implementation of an inherited method.  
 
 
 
