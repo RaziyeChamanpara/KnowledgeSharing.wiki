@@ -169,7 +169,8 @@ Method overloading means having methods with same name but different signatures.
 ## 21. Method overriding?
 method overriding is modifying the implementation of an inherited method.
 
-when we use inheritance there are times that we may want change the implementation of method that we inherit from base class. That's where we can use method overriding, so we override the implementation of an inherited method.  
+when we use inheritance there are times that we may want change the implementation of method that we inherit from base class. That's where we can use method overriding, so we override the implementation of an inherited method. 
+## 22. Interface? 
 
 
 
