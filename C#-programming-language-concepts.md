@@ -171,7 +171,11 @@ method overriding is modifying the implementation of an inherited method.
 
 when we use inheritance there are times that we may want change the implementation of method that we inherit from base class. That's where we can use method overriding, so we override the implementation of an inherited method. 
 ## 22. Interface? 
+An Interface is defined as a syntactical contract that all the classes inheriting the interface should follow. the interface defines the "what" part of syntactical contract, and deriving classes define the 'how' part of syntactical contract.
 
+Interface contain only the declaration of the members.It is the responsibility of deriving class to define the implementation.
+
+It often helps in providing a standard structure that the deriving class would follow   
 
 
 
