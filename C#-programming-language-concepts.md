@@ -175,7 +175,20 @@ An Interface is defined as a syntactical contract that all the classes inheritin
 
 Interface contain only the declaration of the members.It is the responsibility of deriving class to define the implementation.
 
-It often helps in providing a standard structure that the deriving class would follow   
+It often helps in providing a standard structure that the deriving class would follow.
+## 23. Indexers?
+An indexer allows an object to be indexed such as an array. When you define an indexer for a class,this class behave similar to a virtual array. You can then access the instance of this class using the array access operator([]).
+
+### Syntax
+access modifier return type this[parameter type index]
+
+{
+
+get{return the value from the specified index;}
+
+set{set the values at specified index ;}
+
+}   
 
 
 
