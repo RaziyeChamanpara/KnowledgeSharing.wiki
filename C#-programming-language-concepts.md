@@ -220,7 +220,7 @@ object o=i;   **(boxing)**
 int j=(int)o;  **(Unboxing)**
 
 ## 27. Nullable Types
-In C# a value type cannot be null. For example if you define a **bool** it has to be *true* of *false*. But there are cases that you may want set a value type as a null value. In these situation you can use Nullable type.
+In C# a value type cannot be null. For example if you define a **bool** it has to be *true* or *false*. But there are cases that you may want to set null to a vaule type. In these situation you can use Nullable type.
 
 **Nullable** is a Generic structure that is defined in **System** namespace.
 
@@ -232,7 +232,7 @@ For Example
 
 we can solve this issue by using Nullable
 
-**Nullable "<"DateTime">" date=null;** 
+**Nullable\<DateTime\> date=null;** 
 
 or
 
@@ -240,7 +240,7 @@ or
 
 (now we can have a variable that can have either null or a valid DateTime.
 
-Some member of Nullable type are:
+Some members of Nullable type are:
 
 - GetValueOrDefault()
 
