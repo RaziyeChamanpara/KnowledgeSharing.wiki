@@ -1,8 +1,8 @@
-## 1. C# vs .Net framework?
+## 1. C# vs .Net framework
 C# is an object-oriented programming language.
 
 .Net is a framework. It consists of a run-time environment (CLR) and a class library that we use for building applications.
-## 2. What is a class and an object?
+## 2. What is a class and an object
 A class is a container to keep related properties and methods together in a single unit.
 
 An object is an instance of a class.
@@ -92,7 +92,7 @@ In pass by value, the actual data of argument will be copied to method’s param
 In pass by reference, a reference of memory location of argument will be copied to method’s parameter. So, any change on parameter inside method will affect the argument.
 
 
-## 14. Ref modifier vs out modifier?
+## 14. Ref modifier vs out modifier
 Ref tells the compiler that object is initialized before entering the function.
 
 Out tells the compiler that object will be initialized inside the function.
@@ -108,14 +108,14 @@ In summary:
 - constants are static by default.
 - read-only must have set value, by the time constructor exist.
 - read-only are evaluated when instance is created.
-## 16. Access modifiers?
+## 16. Access modifiers
 - **public**:  types and members can be accessed by any code in the same assembly or other assemblies that references it.
 - **private**: type and members can be used only by the code in same class or struct.
 - **protected**: type and member can be used only by the code in the same class or in the classes which inherit from that.
 - **internal**: type and member can be accessed by any code in same assembly but not from another assembly.
 - **protected internal**: types and members can be accessed by any code in the same assembly or from types that are derived from the containing class
-- **Private protected**: access is limited to the containing class or types derived from the containing class within the current assembly. 
-## 17. Static modifier?
+- **private protected**: access is limited to the containing class or types derived from the containing class within the current assembly. 
+## 17. Static modifier
 We use static modifier to declare a static member, which belongs to the type itself rather than to a specific object.
 
 The static modifier can be used with classes, fields, methods, properties, operators, events, and constructors, but it cannot be used for indexers, finalizers, and types other than classes.  
@@ -137,7 +137,7 @@ a static constructor in non-static class runs only once when the class is instan
 
 A static constructor in static class runs only once when any of static members accessed for the first time. 
 
-## 18. Sealed modifier?
+## 18. Sealed modifier
 - ### **Sealed Class**
 When applied to a class, the sealed modifier prevents other classes from inheriting from it.
 - ### **Sealed Method/Property**
@@ -148,7 +148,7 @@ We use sealed modifier:
 - To prevent the potential that deriving classes could modify your classes in such a way that they would no longer work correctly or as expected.
 	
 	
-## 19. Abstract modifier?
+## 19. Abstract modifier
 Abstract modifier indicates that a class or a member is missing implementation, and must be implemented in derived class.
  
 We use abstract when we want to provide some common behaviour, while forcing other
@@ -164,19 +164,19 @@ Abstract classes have the following features
 - Do not have implementations.
 - Must be overridden in non-abstract derived class
 
-## 20. Method overloading?
+## 20. Method overloading
 Method overloading means having methods with same name but different signatures. it performs by changing the number of arguments and the data types of arguments.
-## 21. Method overriding?
+## 21. Method overriding
 method overriding is modifying the implementation of an inherited method.
 
 when we use inheritance there are times that we may want change the implementation of method that we inherit from base class. That's where we can use method overriding, so we override the implementation of an inherited method. 
-## 22. Interface? 
+## 22. Interface
 An Interface is defined as a syntactical contract that all the classes inheriting the interface should follow. the interface defines the "what" part of syntactical contract, and deriving classes define the 'how' part of syntactical contract.
 
 Interface contain only the declaration of the members.It is the responsibility of deriving class to define the implementation.
 
 It often helps in providing a standard structure that the deriving class would follow.
-## 23. Indexers?
+## 23. Indexers
 An indexer allows an object to be indexed such as an array. When you define an indexer for a class,this class behave similar to a virtual array. You can then access the instance of this class using the array access operator([]).
 
 ### Syntax
@@ -189,13 +189,13 @@ access modifier return type **this**[parameter type index]
 **set**{set the values at specified index ;}
 
 **}** 
-## 24. Generics?  
+## 24. Generics 
 Generics are used to create reusable classes to decrease code redundancy, increase type safety and performance.
 
 The most usage of generics is for creating collection classes.
 
 Here in **System.Collections.Generic** you can see all generic collections in .Net.
-## 25. Boxing?
+## 25. Boxing
 Boxing is the process of converting a **value type** to the type **object** .
 
 Boxing is implicit.
@@ -205,7 +205,19 @@ Boxing is implicit.
 int i=123;
 
 object o=i; (**this line boxes i**)
+## 26. Unboxing
 
+Unboxing extracts the value type from the object.
+
+Unboxing is explicit.
+
+**Example:**
+
+int i=123;   **(value type)**
+
+object o=i;   **(boxing)**
+
+int j=(int)o;  **(Unboxing)**
 
 
 
