@@ -232,7 +232,7 @@ For Example
 
 we can solve this issue by using **Nullable**
 
-**Nullable"<"DateTime> date=null;**   
+**Nullable"<DateTime> date=null;**   
 
 (now we can have a variable that can have either null or a valid DateTime) 
  
