@@ -242,9 +242,11 @@ or
 
 Some member of Nullable type are:
 
--GetValueOrDefault()
--HasValue
--value
+- GetValueOrDefault()
+
+- HasValue
+
+- value
  
  
 
