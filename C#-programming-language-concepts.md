@@ -204,7 +204,7 @@ Boxing is implicit.
 
 int i=123;
 
-object o=i; (**this line boxes i**)
+object o=i; **(this line boxes i)**
 ## 26. Unboxing
 
 Unboxing extracts the value type from the object.
