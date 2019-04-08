@@ -219,7 +219,7 @@ object o=i;   **(boxing)**
 
 int j=(int)o;  **(Unboxing)**
 
-** 27. Nullable Types
+## 27. Nullable Types
 In C# a value type cannot be null. For example if you define a **bool** it has to be *true* of *false*. But there are cases that you may want set a value type as a null value. In these situation you can use Nullable type.
 
 **Nullable** is a Generic structure that is defined in **System** namespace.
