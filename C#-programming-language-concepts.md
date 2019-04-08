@@ -228,9 +228,9 @@ For Example
 
 **DateTime date = null;**   
 
-(you will get an error because DateTime is a value type as a result cannot be set to null)
+you will get an error because DateTime is a value type as a result cannot be set to null.
 
-we can solve this issue by using Nullable
+we can solve this issue by using Nullable.
 
 **Nullable\<DateTime\> date=null;** 
 
@@ -238,7 +238,7 @@ or
 
 **DateTime? date=null;**  
 
-(now we can have a variable that can have either null or a valid DateTime.
+Now we can have a variable that can have either null or a valid DateTime.
 
 Some members of Nullable type are:
 
