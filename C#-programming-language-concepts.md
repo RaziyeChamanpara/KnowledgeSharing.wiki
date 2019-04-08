@@ -196,7 +196,7 @@ The most usage of generics is for creating collection classes.
 
 Here in **System.Collections.Generic** you can see all generic collections in .Net.
 ## 25. Boxing?
-Boxing is the process of converting a value type to the type **object** .
+Boxing is the process of converting a **value type** to the type **object** .
 
 Boxing is implicit.
 
