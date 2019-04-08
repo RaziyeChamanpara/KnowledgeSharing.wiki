@@ -226,11 +226,15 @@ In C# a value type cannot be null. For example if you define a **bool** it has t
 
 For Example
 
-**DateTime date = null**   (you will get an error because DateTime is a value type as a result cannot be set to null)
+**DateTime date = null;**   
 
-we can solve this issue by using Nullable
+(you will get an error because DateTime is a value type as a result cannot be set to null)
 
-**Nullable<DateTime> date=null;**  (now we can have a variable that can have either null or a valid DateTime) 
+we can solve this issue by using **Nullable**
+
+**Nullable<DateTime> date=null;**   
+
+(now we can have a variable that can have either null or a valid DateTime) 
  
 
 
