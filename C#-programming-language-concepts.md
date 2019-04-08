@@ -188,7 +188,11 @@ get{return the value from the specified index;}
 
 set{set the values at specified index ;}
 
-}   
+} 
+## 24. Generics?  
+Generics are used to create reusable classes to decrease code redundancy, increase type safety and performance.
+
+The most usage of generics is for creating collection classes.
 
 
 
