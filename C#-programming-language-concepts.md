@@ -200,11 +200,11 @@ Boxing is the process of converting a value type to the type **object** .
 
 Boxing is implicit.
 
-Example:
+**Example**:
 
 int i=123;
 
-object o=i; (*this line boxes i*)
+object o=i; (**_this line boxes i_**)
 
 
 
