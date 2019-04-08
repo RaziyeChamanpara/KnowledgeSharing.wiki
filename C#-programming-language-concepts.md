@@ -194,7 +194,7 @@ Generics are used to create reusable classes to decrease code redundancy, increa
 
 The most usage of generics is for creating collection classes.
 
-Here in System.Collections.Generic you can see all generic collections in .Net.
+Here in **System.Collections.Generic** you can see all generic collections in .Net.
 ## 25. Boxing?
 Boxing is the process of converting a value type to the type **object** 
 
