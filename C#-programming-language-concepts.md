@@ -108,6 +108,7 @@ In summary:
 - constants are static by default.
 - read-only must have set value, by the time constructor exist.
 - read-only are evaluated when instance is created.
+- Constants should be used when the value is not changing during run time, and read-only variables are used mostly when their actual value is unknown before run time.
 ## 16. Access modifiers
 - **public**:  types and members can be accessed by any code in the same assembly or other assemblies that references it.
 - **private**: type and members can be used only by the code in same class or struct.
