@@ -238,7 +238,14 @@ or
 
 **DateTime? date=null;**  
 
-(now we can have a variable that can have either null or a valid DateTime) 
+(now we can have a variable that can have either null or a valid DateTime.
+
+Some member of Nullable type are:
+
+-GetValueOrDefault()
+-HasValue
+-value
+ 
  
 
 
