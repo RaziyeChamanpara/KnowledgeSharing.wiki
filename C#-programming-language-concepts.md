@@ -180,15 +180,15 @@ It often helps in providing a standard structure that the deriving class would f
 An indexer allows an object to be indexed such as an array. When you define an indexer for a class,this class behave similar to a virtual array. You can then access the instance of this class using the array access operator([]).
 
 ### Syntax
-access modifier return type this[parameter type index]
+**access** **modifier** **return** **type** **this**[parameter type index]
 
-{
+**{**
 
-get{return the value from the specified index;}
+**get**{return the value from the specified index;}
 
-set{set the values at specified index ;}
+**set**{set the values at specified index ;}
 
-} 
+**}** 
 ## 24. Generics?  
 Generics are used to create reusable classes to decrease code redundancy, increase type safety and performance.
 
