@@ -200,7 +200,7 @@ Boxing is the process of converting a **value type** to the type **object** .
 
 Boxing is implicit.
 
-**Example**:
+**Example:**
 
 int i=123;
 
