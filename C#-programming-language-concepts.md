@@ -204,7 +204,7 @@ Boxing is implicit.
 
 int i=123;
 
-object o=i; (**_this line boxes i_**)
+object o=i; (**this line boxes i**)
 
 
 
