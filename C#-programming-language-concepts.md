@@ -251,6 +251,8 @@ Some members of Nullable type are:
 - HasValue
 
 - value
+## 28. Delegate?
+A delegate is like a pointer to a function. It is reference type data type and it holds a reference of a method. 
  
  
 
