@@ -194,6 +194,8 @@ access modifier return type **this**[parameter type index]
 
 **}** 
 ## 24. Generics 
+Generics allow you to write a class or method that can work with any data type. in other words, generics allow you to delay the specification of the data type of programming elements in a class or method until it is actually used in the program.
+
 Generics are used to create reusable classes to decrease code redundancy, increase type safety and performance.
 
 The most usage of generics is for creating collection classes.
