@@ -155,6 +155,9 @@ Abstract modifier indicates that a class or a member is missing implementation, 
 We use abstract when we want to provide some common behaviour, while forcing other
 developers to follow our design.
  ### **Abstract class**
+An Abstract class is a class which is denoted by **abstract** keyword and can be used only as a Base class. An Abstract class should always be inherited. An instance of the class itself cannot be created. 
+
+
 Abstract classes have the following features
 - An abstract class cannot be instantiated.
 - An abstract class may contain abstract methods and accessors.
