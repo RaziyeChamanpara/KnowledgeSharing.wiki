@@ -257,7 +257,7 @@ Some members of Nullable type are:
 
 - value
 ## 28. Delegate?
-A delegate is like a pointer to a method or group of method.
+A delegate is like a pointer to a method or group of methods.
 
 It is a reference type data type and it holds a reference to a method or a number of methods. 
  
