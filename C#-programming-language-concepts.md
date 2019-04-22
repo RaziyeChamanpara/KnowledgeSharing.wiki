@@ -1,7 +1,16 @@
 ## 1. C# vs .Net framework
 C# is an object-oriented programming language.
 
-.Net is a framework. It consists of a run-time environment (CLR) and a class library that we use for building applications.
+.Net is a framework. It consists a run-time environment (CLR) and a class library that helps you to write following types of application:
+
+Windows Applications
+
+Web applications
+
+Web Services
+
+_Library is a collection of reusable code that is used to solve common problem ._
+
 ## 2. What is a class and an object
 A class is a container to keep related properties and methods together in a single unit.
 
