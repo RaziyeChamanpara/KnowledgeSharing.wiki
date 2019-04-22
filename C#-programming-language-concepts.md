@@ -269,6 +269,12 @@ Some members of Nullable type are:
 A delegate is like a pointer to a method or group of methods.
 
 It is a reference type data type and it holds a reference to a method or a number of methods. 
+
+## 29. LINQ?
+LINQ stands for Language integrated Query. LINQ has a great power of querying on any source of data. The data source could be collections of objects, database or XML files. We can easily retrieve data from any object that implements the IEnumerable<T> interface.
+
+In short, LINQ bridges the gap between the world of object and the world of data.
+
  
  
 
