@@ -310,6 +310,9 @@ Some of predefined exception classes are:
 
 - System.InvalidCastException
  
+## 31. Garbage Collection?
+Garbage collection is a process of automatically realising memory occupied by object which no longer used.
+It is done by CLR.  
 
 
 
