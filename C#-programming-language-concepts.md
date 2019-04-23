@@ -300,6 +300,17 @@ Closing connection  to database, realising file handlers and so on can kept on f
 
 If non of predefined exception meet our needs we can create our own  exception class by deriving from **Exception** class.
 
+Some of predefined exception classes are:
+
+- System.NullRefrenceException
+
+- System.OutOfRangeException
+
+- System.DivdeByZeroException
+
+- System.InvalidCastException
+ 
+
 
 
 
