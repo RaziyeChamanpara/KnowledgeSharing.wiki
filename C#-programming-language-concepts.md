@@ -11,7 +11,7 @@ C# is an object-oriented programming language.
 
 _Library is a collection of reusable code that is used to solve common problem ._
 
-## 2. What is a class and an object
+## 2. What is a class and an object?
 A class is a container to keep related properties and methods together in a single unit.
 
 An object is an instance of a class.
