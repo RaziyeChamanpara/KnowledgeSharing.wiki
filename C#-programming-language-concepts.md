@@ -275,6 +275,31 @@ LINQ stands for Language integrated Query. LINQ has a great power of querying on
 
 In short, LINQ bridges the gap between the world of object and the world of data.
 
+## 30. Exception Handling?
+Exception Handling is done using four keywords in c#:
+
+- try
+
+We put the code that might throw exception inside try block. 
+
+- catch
+
+When the exception happens catch block is executed. 
+
+- throw
+
+Throw an exception when a problem occurs.
+
+- finally
+
+It is a block of code which execute regardless whether an exception is caught or not.
+
+Closing connection  to database, realising file handlers and so on can kept on finally block. 
+
+
+
+
+
  
  
 
