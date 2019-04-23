@@ -39,6 +39,7 @@ Interfaces, abstract classes, inheritance and polymorphism are tools to provide 
 
 ## 4. What is managed code?
 A code whose execution is managed by CLR.
+
 Managed code is written in one of the high-level languages that can be run on top of .Net
 Such as C#, Visual Basic, F# and the others.
 
