@@ -310,9 +310,22 @@ Some of predefined exception classes are:
 
 - System.InvalidCastException
  
-## 31. Garbage Collection?
+## 31. Garbage Collection
 Garbage collection is a process of automatically realising memory occupied by object which no longer used.
 It is done by CLR.  
+
+## 32. Partial Class
+It is possible to split the definition of a class, a struct, an interface or a method over two or more source files. Each source file contain a section of a type or method definition and all part are combined when the application is complied.
+
+Partial class can be created in same namespace. it doesn't allowed to create a partial class in different namespace.
+
+## 33. HashTable
+Hashtable represent a collection of key/value pair. It contains value base on key.
+**Dictionary** is also a collection of key/value pair, but Dictionary is a generic type while hashtable is not.
+
+## 34. Using Statement
+Using statement is a block of code which obtains a resource, use it and automatically realise it by calling the **Dispose** method  after completing the using statement.
+
 
 
 
