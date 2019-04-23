@@ -296,6 +296,10 @@ It is a block of code which execute regardless whether an exception is caught or
 
 Closing connection  to database, realising file handlers and so on can kept on finally block. 
 
+- ### Custom exception
+
+If non of predefined exception meet our needs we can create our own  exception class by deriving from **Exception** class.
+
 
 
 
