@@ -38,7 +38,7 @@ It is a process of identifying critical behaviour and data of an object and elim
 Interfaces, abstract classes, inheritance and polymorphism are tools to provide abstraction in c#.
 
 ## 4. What is managed code?
-A code whose execution is managed by CLR. In other words, code executing under the control of CLR is called managed code.
+A code whose execution is managed by CLR.
 Managed code is written in one of the high-level languages that can be run on top of .Net
 Such as C#, Visual Basic, F# and the others.
 
