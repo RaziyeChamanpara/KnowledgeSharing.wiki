@@ -325,7 +325,7 @@ Dictionary and Hashtable in C# are used to hold data as a collection of key-valu
 
 - ### Dictionary
  
-- Dictionary is generic type [**Dictionary<TKey,TValue>**]
+- Dictionary is generic type [ **Dictionary<TKey,TValue>** ]
 
 - Dictionary class is a strong type < TKey,TValue > Hence, you must specify the data types for key and value.
 
