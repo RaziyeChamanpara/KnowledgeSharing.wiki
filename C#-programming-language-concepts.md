@@ -320,8 +320,33 @@ It is possible to split the definition of a class, a struct, an interface or a m
 
 Partial class can be created in same namespace. it doesn't allowed to create a partial class in different namespace.
 
-## 33. HashTable
-Hashtable represent a collection of key/value pair. It contains value base on key.
+## 33. HashTable vs Dictionary
+Dictionary and Hashtable in C# are used to hold data as a collection of key-value pair. There are some differences between a Dictionary and a Hashtable. 
+
+- ### Dictionary
+ 
+- Dictionary is generic type [**Dictionary<TKey,TValue>**]
+
+- Dictionary class is a strong type < TKey,TValue > Hence, you must specify the data types for key and value.
+
+- There is no need of boxing/unboxing so it is faster than Hashtable.
+
+- When you try to access non existing key dictionary, it gives run-time error.
+
+- Dictionary maintains an order of the stored values.
+ 
+- ### Hashtable 
+
+- Hashtable is non-generic type.
+
+- Hashtable is a weekly typed data structure, so you can add any key and values of any object types.
+
+- values need to have boxing/unboxing so it is slower than Dictionary.
+
+- When you try to access non existing key Hashtable, it gives null values.
+
+- Hashtable never maintains an order of the stored values.
+
 **Dictionary** is also a collection of key/value pair, but Dictionary is a generic type while hashtable is not.
 
 ## 34. Using Statement
