@@ -327,7 +327,7 @@ Dictionary and Hashtable in C# are used to hold data as a collection of key-valu
  
 - Dictionary is generic type [ **Dictionary<TKey,TValue>** ]
 
-- Dictionary class is a strong type < TKey,TValue > Hence, you must specify the data types for key and value.
+- Dictionary class is a strong type **< TKey,TValue >** so, you must specify the data types for key and value.
 
 - There is no need of boxing/unboxing so it is faster than Hashtable.
 
